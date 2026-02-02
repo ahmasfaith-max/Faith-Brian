@@ -1,0 +1,223 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alex & Jamie — Wedding</title>
+  <meta name="description" content="You're invited to celebrate the wedding of Alex & Jamie." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="hero" id="top">
+    <nav class="nav">
+      <a class="logo" href="#top">A♡J</a>
+      <div class="navlinks">
+        <a href="#details">Details</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#travel">Travel</a>
+        <a href="#registry">Registry</a>
+        <a class="btn small" href="#rsvp">RSVP</a>
+      </div>
+    </nav>
+
+    <div class="hero-inner">
+      <p class="kicker">Save the Date</p>
+      <h1>Alex & Jamie</h1>
+      <p class="subtitle">Saturday, June 20, 2026 • Tagaytay, Philippines</p>
+      <div class="hero-cta">
+        <a class="btn" href="#rsvp">RSVP</a>
+        <a class="btn ghost" href="#details">View Details</a>
+      </div>
+      <p class="countdown" id="countdown" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section intro">
+      <div class="container grid two">
+        <div>
+          <h2>We’re getting married!</h2>
+          <p>
+            We can’t wait to celebrate with you. Please explore the details below and let us know if you can make it.
+          </p>
+          <p class="note">Dress code: <strong>Garden Formal</strong></p>
+        </div>
+        <div class="card">
+          <h3>Quick info</h3>
+          <ul class="list">
+            <li><strong>Date:</strong> June 20, 2026</li>
+            <li><strong>Ceremony:</strong> 3:30 PM</li>
+            <li><strong>Reception:</strong> 5:00 PM</li>
+            <li><strong>Venue:</strong> The Ridge Estate, Tagaytay</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="details">
+      <div class="container">
+        <h2>Venue & Details</h2>
+        <div class="grid two">
+          <div class="card">
+            <h3>Ceremony & Reception</h3>
+            <p><strong>The Ridge Estate</strong><br>Tagaytay City, Cavite</p>
+            <p>Parking is available on-site. Please arrive 20–30 minutes early.</p>
+            <a class="link" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/search/?api=1&query=Tagaytay">
+              Open in Google Maps →
+            </a>
+          </div>
+
+          <div class="card">
+            <h3>Dress Code</h3>
+            <p><strong>Garden Formal</strong></p>
+            <p>Think: suits, long dresses, cocktail dresses. Avoid white/ivory.</p>
+            <p class="note">Tip: bring a light layer—Tagaytay evenings can be cool.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="schedule">
+      <div class="container">
+        <h2>Schedule</h2>
+        <div class="timeline">
+          <div class="t-item">
+            <div class="t-time">2:45 PM</div>
+            <div class="t-body"><strong>Guest arrival</strong><span>Welcome drinks</span></div>
+          </div>
+          <div class="t-item">
+            <div class="t-time">3:30 PM</div>
+            <div class="t-body"><strong>Ceremony</strong><span>Unplugged ceremony</span></div>
+          </div>
+          <div class="t-item">
+            <div class="t-time">4:15 PM</div>
+            <div class="t-body"><strong>Cocktail hour</strong><span>Photos + appetizers</span></div>
+          </div>
+          <div class="t-item">
+            <div class="t-time">5:00 PM</div>
+            <div class="t-body"><strong>Reception</strong><span>Dinner + speeches + dancing</span></div>
+          </div>
+          <div class="t-item">
+            <div class="t-time">9:30 PM</div>
+            <div class="t-body"><strong>Send-off</strong><span>See you soon!</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="travel">
+      <div class="container">
+        <h2>Travel</h2>
+        <div class="grid three">
+          <div class="card">
+            <h3>Getting there</h3>
+            <p>Tagaytay is about 1.5–2.5 hours from Metro Manila depending on traffic.</p>
+            <p class="note">Consider leaving early, especially on weekends.</p>
+          </div>
+          <div class="card">
+            <h3>Where to stay</h3>
+            <p>Add 2–4 recommended hotels/airbnbs here.</p>
+            <ul class="list">
+              <li>Hotel 1</li>
+              <li>Hotel 2</li>
+              <li>Hotel 3</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Questions?</h3>
+            <p>Text us anytime.</p>
+            <p class="note">Coordinator: (Name) • +63 XXX XXX XXXX</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="registry">
+      <div class="container">
+        <h2>Registry</h2>
+        <div class="grid two">
+          <div class="card">
+            <h3>Registry links</h3>
+            <p>Add your registry links below:</p>
+            <ul class="list">
+              <li><a class="link" href="#" target="_blank" rel="noopener">Registry 1</a></li>
+              <li><a class="link" href="#" target="_blank" rel="noopener">Registry 2</a></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Notes</h3>
+            <p>Your presence is the best gift. If you’d like to give, we’re registered above.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="rsvp">
+      <div class="container">
+        <h2>RSVP</h2>
+        <div class="grid two">
+          <div class="card">
+            <h3>Let us know by May 15, 2026</h3>
+            <p>Please click the button below to RSVP.</p>
+            <!-- Replace the # with your Google Form link -->
+            <a class="btn" href="#" target="_blank" rel="noopener">Open RSVP Form</a>
+            <p class="note">Tip: Google Forms is easiest for collecting names, meal choices, and plus-ones.</p>
+          </div>
+
+          <div class="card">
+            <h3>What to include in your form</h3>
+            <ul class="list">
+              <li>Full name(s)</li>
+              <li>Attending? (Yes/No)</li>
+              <li>Number of guests (if allowed)</li>
+              <li>Meal preference</li>
+              <li>Allergies</li>
+              <li>Phone/email</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>With love, Alex & Jamie</p>
+        <p class="note">© <span id="year"></span> • Built with ♡</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Countdown (edit your date/time below)
+    const weddingDate = new Date("2026-06-20T15:30:00+08:00").getTime();
+    const el = document.getElementById("countdown");
+
+    function tick() {
+      const now = Date.now();
+      const diff = weddingDate - now;
+
+      if (diff <= 0) {
+        el.textContent = "Today’s the day! 🎉";
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+
+      el.textContent = `${days} days • ${hours} hours • ${mins} minutes to go`;
+      requestAnimationFrame(() => setTimeout(tick, 1000));
+    }
+    tick();
+  </script>
+</body>
+</html>
